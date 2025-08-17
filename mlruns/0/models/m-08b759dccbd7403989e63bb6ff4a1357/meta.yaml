@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Harsh%20Teckchandani/Desktop/mlops_project/mlruns/0/models/m-08b759dccbd7403989e63bb6ff4a1357/artifacts
+creation_timestamp: 1755445684678
+experiment_id: '0'
+last_updated_timestamp: 1755445691585
+model_id: m-08b759dccbd7403989e63bb6ff4a1357
+model_type: null
+name: log_reg_model
+source_run_id: 9ed17dea03754d82840a3c9229748a92
+status: 2
+status_message: null

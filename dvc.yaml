@@ -1,0 +1,24 @@
+stages:
+  preprocess:
+    cmd: python src/data_preprocess.py
+    deps:
+      - data/iris.csv
+      - src/data_preprocess.py
+    outs:
+      - data/train.csv
+      - data/test.csv
+
+  train:
+    cmd: python src/train.py
+    deps:
+      - data/train.csv
+      - src/train.py
+    outs:
+      - models/model.pkl
+
+  evaluate:
+    cmd: python src/evaluate.py
+    deps:
+      - data/test.csv
+      - models/model.pkl
+      - src/evaluate.py
